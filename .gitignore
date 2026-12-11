@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+# Private textbook corpus — never published (see README "Corpus" note)
+data/corpus_kr.txt
+data/corpus_kr_raw.txt
+data/graph.json
+# Relate store is binary (Parquet/WAL); rebuild it with one command (see README)
+store/
